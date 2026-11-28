@@ -9061,7 +9061,7 @@
     "Author": "Era",
     "Name": "Shop Item Revealer",
     "InternalName": "ShopItemRevealer",
-    "AssemblyVersion": "1.2.15.0",
+    "AssemblyVersion": "1.2.15.1",
     "Description": "Opens a window when speaking with a supported vendor, showing items that are not unlocked and what their conditions are. It checks quests, achievements, and reputation requirements.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Era-FFXIV/ShopItemRevealer",
@@ -9081,7 +9081,7 @@
     "_Dip17Channel": "stable",
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "LastUpdate": "1777509404",
+    "LastUpdate": "1795844903",
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Dalamud-DailyRoutines/PluginDistD17/main/stable/ShopItemRevealer/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/Dalamud-DailyRoutines/PluginDistD17/main/testing-live/ShopItemRevealer/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Dalamud-DailyRoutines/PluginDistD17/main/testing-live/ShopItemRevealer/latest.zip"
@@ -10996,8 +10996,8 @@
     "Author": "Megurt",
     "Name": "Which Mount",
     "InternalName": "WhichMount",
-    "AssemblyVersion": "1.5.5.0",
-    "Description": "Shows information about mounts other players are using.\n\nFeatures:\n- 'Find Mount' in a player's context menu: shows their mount and how to get it.\n- Mount name and unlock status in the target tooltip.\n- Mount database with search, expansion filter and acquisition info.\n- Trial mount tracks with totem counts (inventory, saddlebag, retainers).\n- Chat links: click a mount or totem icon to link it in chat, jump back from any link via 'Open in WhichMount'.",
+    "AssemblyVersion": "1.5.6.0",
+    "Description": "Shows information about mounts other players are using.\n\nFeatures:\n- 'Find Mount' in a player's context menu: shows their mount and how to get it.\n- Mount name and unlock status in the target tooltip.\n- Mount database with search, filters (expansion, unlocked, obtainable, market board, Mog Station, category) and acquisition info.\n- Trial mount tracks with totem counts (inventory, saddlebag, retainers).\n- Chat links: click a mount or totem icon to link it in chat, jump back from any link via 'Open in WhichMount'.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/megurte/WhichMount",
     "Tags": [
@@ -11027,7 +11027,7 @@
     "TestingAssemblyVersion": "1.0.0.2",
     "TestingDalamudApiLevel": 15,
     "IsTestingExclusive": "False",
-    "LastUpdate": "1781383201",
+    "LastUpdate": "1795881427",
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Dalamud-DailyRoutines/PluginDistD17/main/stable/WhichMount/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/Dalamud-DailyRoutines/PluginDistD17/main/testing-live/WhichMount/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Dalamud-DailyRoutines/PluginDistD17/main/testing-live/WhichMount/latest.zip"
