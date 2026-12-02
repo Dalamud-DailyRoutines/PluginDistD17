@@ -233296,9 +233296,9 @@
           }
         },
         "MogMogCheck": {
-          "BuiltCommit": "2261b6b08ec7509a78e5741eb9f9123f7e9d1c4c",
-          "TimeBuilt": "2026-10-23T01:42:13.547216+00:00",
-          "EffectiveVersion": "3.6.1.0",
+          "BuiltCommit": "efb5b613448934f9f764d75383fc75629b274075",
+          "TimeBuilt": "2026-12-01T23:52:38.7799454+00:00",
+          "EffectiveVersion": "3.6.2.0",
           "MinimumVersion": null,
           "Changelogs": {
             "3.2.0.0": {
@@ -234864,6 +234864,94 @@
                 {
                   "Key": "Microsoft.Extensions.Primitives",
                   "Version": "10.0.13"
+                },
+                {
+                  "Key": "Microsoft.CodeAnalysis.Analyzers",
+                  "Version": "4.14.0"
+                },
+                {
+                  "Key": "Microsoft.CodeAnalysis.CSharp",
+                  "Version": "4.14.0"
+                },
+                {
+                  "Key": "NETStandard.Library",
+                  "Version": "2.0.3"
+                },
+                {
+                  "Key": "Microsoft.CodeAnalysis.Common",
+                  "Version": "4.14.0"
+                },
+                {
+                  "Key": "Microsoft.NETCore.Platforms",
+                  "Version": "1.1.0"
+                },
+                {
+                  "Key": "System.Buffers",
+                  "Version": "4.5.1"
+                },
+                {
+                  "Key": "System.Collections.Immutable",
+                  "Version": "9.0.0"
+                },
+                {
+                  "Key": "System.Memory",
+                  "Version": "4.5.5"
+                },
+                {
+                  "Key": "System.Numerics.Vectors",
+                  "Version": "4.5.0"
+                },
+                {
+                  "Key": "System.Reflection.Metadata",
+                  "Version": "9.0.0"
+                },
+                {
+                  "Key": "System.Runtime.CompilerServices.Unsafe",
+                  "Version": "6.0.0"
+                },
+                {
+                  "Key": "System.Text.Encoding.CodePages",
+                  "Version": "7.0.0"
+                },
+                {
+                  "Key": "System.Threading.Tasks.Extensions",
+                  "Version": "4.5.4"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "Haselnussbomber"
+            },
+            "3.6.2.0": {
+              "TimeReleased": "2026-12-01T23:52:38.7799795+00:00",
+              "Changelog": "- **Fixed:** The wrong list of items was displayed for Moogle Treasure Trove: The Second Hunt for Astronomy.",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/Haselnussbomber/HaselCommon.git",
+                  "Version": "a3e0063a999120c5db465c86e8fce5cf9b0c7442"
+                },
+                {
+                  "Key": "AutoCtor",
+                  "Version": "4.0.2"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "Roslynator.Analyzers",
+                  "Version": "5.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.DependencyInjection.Abstractions",
+                  "Version": "10.0.15"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Logging.Abstractions",
+                  "Version": "10.0.15"
                 },
                 {
                   "Key": "Microsoft.CodeAnalysis.Analyzers",
@@ -275000,9 +275088,9 @@
           }
         },
         "JobRoulettePlugin": {
-          "BuiltCommit": "a32312d22bff3f7ae090072abfa9d229d2112415",
-          "TimeBuilt": "2026-11-30T08:40:07.0678622+00:00",
-          "EffectiveVersion": "1.8.0.0",
+          "BuiltCommit": "d4e892ac30564d966c8cfbb253d0e6a8c620ad25",
+          "TimeBuilt": "2026-12-01T23:55:42.5623762+00:00",
+          "EffectiveVersion": "1.9.0.0",
           "MinimumVersion": null,
           "Changelogs": {
             "1.0.0.1": {
@@ -275179,6 +275267,22 @@
                 }
               ],
               "Reviewer": "reiichi001",
+              "Submitter": "sleeds2"
+            },
+            "1.9.0.0": {
+              "TimeReleased": "2026-12-01T23:55:42.562416+00:00",
+              "Changelog": "**Update**: Added a main plugin window for ease-of-use.\n- All Roulette actions have been added as buttons to this main UI.\n- Option added to set main Job Roulette slash command (/jr or /jobroulette) to open UI or pick a random glamour. \n",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
               "Submitter": "sleeds2"
             }
           }
@@ -316831,9 +316935,9 @@
           "Changelogs": {}
         },
         "DailyDuty": {
-          "BuiltCommit": "a869eea1e598605b743eb23624a7e6cca3907031",
-          "TimeBuilt": "2026-11-29T22:52:35.4836778+00:00",
-          "EffectiveVersion": "6.1.0.5",
+          "BuiltCommit": "0499f20eec19f5e549560f2491a519da49b926d7",
+          "TimeBuilt": "2026-12-01T03:07:05.4644521+00:00",
+          "EffectiveVersion": "6.1.0.6",
           "MinimumVersion": null,
           "Changelogs": {
             "5.3.0.0": {
@@ -317891,6 +317995,26 @@
                 {
                   "Key": "https://github.com/MidoriKami/KamiToolKit",
                   "Version": "0c0282a934b811f36968a7c39cd47bbb7130dc52"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nebel",
+              "Submitter": "MidoriKami"
+            },
+            "6.1.0.6": {
+              "TimeReleased": "2026-12-01T03:07:05.4644818+00:00",
+              "Changelog": "Restore TodoPanel Collapse Feature\n\nFix Timers not hiding on completion\n\nFix TodoPanel scaled anchor position",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/MidoriKami/KamiToolKit",
+                  "Version": "2643a068eab9001754078e9205ce532b98c3946f"
                 },
                 {
                   "Key": "DalamudPackager",
@@ -329986,9 +330110,9 @@
           }
         },
         "ArchipelagoXIV": {
-          "BuiltCommit": "f3832265992ebe466e9d7119795de22ae1ae9fa5",
-          "TimeBuilt": "2026-10-26T23:21:48.4920732+00:00",
-          "EffectiveVersion": "0.32.0.0",
+          "BuiltCommit": "9e523ce5de5058ad6358285712ae7233b82e9c8b",
+          "TimeBuilt": "2026-12-01T23:55:53.6891564+00:00",
+          "EffectiveVersion": "0.32.1.0",
           "MinimumVersion": null,
           "Changelogs": {
             "0.19.5.0": {
@@ -330382,6 +330506,34 @@
               ],
               "Reviewer": "reiichi001",
               "Submitter": "silasary"
+            },
+            "0.32.1.0": {
+              "TimeReleased": "2026-12-01T23:55:53.6891581+00:00",
+              "Changelog": "Added all custom delivery fish from 7.5. Fixed an error where collectable fish weren\u0027t handled. Waking sands check now works with non-english client languages, and fixed an issue where Waking Sands location was sending regardless of region logic.",
+              "UsedNeeds": [
+                {
+                  "Key": "Archipelago.MultiClient.Net",
+                  "Version": "6.7.1"
+                },
+                {
+                  "Key": "Archipelago.MultiClient.Net.Analyzers",
+                  "Version": "2.0.3"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "KamiToolKit",
+                  "Version": "2.2.65"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "shonicth"
             }
           }
         },
@@ -346522,9 +346674,9 @@
           }
         },
         "JobRoulettePlugin": {
-          "BuiltCommit": "a32312d22bff3f7ae090072abfa9d229d2112415",
-          "TimeBuilt": "2026-11-29T12:06:27.7271365+00:00",
-          "EffectiveVersion": "1.8.0.0",
+          "BuiltCommit": "d4e892ac30564d966c8cfbb253d0e6a8c620ad25",
+          "TimeBuilt": "2026-12-01T23:56:00.7014495+00:00",
+          "EffectiveVersion": "1.9.0.0",
           "MinimumVersion": null,
           "Changelogs": {
             "1.0.1.0": {
@@ -346733,6 +346885,22 @@
                 }
               ],
               "Reviewer": "nebel",
+              "Submitter": "sleeds2"
+            },
+            "1.9.0.0": {
+              "TimeReleased": "2026-12-01T23:56:00.7014518+00:00",
+              "Changelog": "**Update**: Added a main plugin window for ease-of-use.\n- All Roulette actions have been added as buttons to this main UI.\n- Option added to set main Job Roulette slash command (/jr or /jobroulette) to open UI or pick a random glamour. \n",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
               "Submitter": "sleeds2"
             }
           }
@@ -349466,9 +349634,9 @@
           }
         },
         "HitSpark": {
-          "BuiltCommit": "4e78a9d273532374df275f0248c1672803125f7c",
-          "TimeBuilt": "2026-11-28T05:02:48.0362118+00:00",
-          "EffectiveVersion": "0.6.1.0",
+          "BuiltCommit": "a71806da6f757f654169bdfff3a6504d96ac4544",
+          "TimeBuilt": "2026-12-01T03:07:13.7982956+00:00",
+          "EffectiveVersion": "0.6.2.0",
           "MinimumVersion": null,
           "Changelogs": {
             "0.1.0.0": {
@@ -349581,6 +349749,22 @@
                 }
               ],
               "Reviewer": "nathanctech",
+              "Submitter": "GitHixy"
+            },
+            "0.6.2.0": {
+              "TimeReleased": "2026-12-01T03:07:13.7982972+00:00",
+              "Changelog": "- Fixed: positionals on enemies that can be hit from any side (no arrow on their target ring, like many Bozja mobs and bosses at the edge of their arena) showed \u0022missed\u0022 even though the game gave you the bonus. They now always count as landed, just like with True North.\n",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nebel",
               "Submitter": "GitHixy"
             }
           }
@@ -377511,6 +377695,41 @@
       "Version": "3.0.342",
       "ReviewedBy": "reiichi001",
       "ReviewedAt": "2026-11-29T23:16:50.9949011Z"
+    },
+    {
+      "Type": 2,
+      "Key": "https://github.com/MidoriKami/KamiToolKit",
+      "Version": "2643a068eab9001754078e9205ce532b98c3946f",
+      "ReviewedBy": "nebel",
+      "ReviewedAt": "2026-12-01T03:07:05.5390738Z"
+    },
+    {
+      "Type": 2,
+      "Key": "https://github.com/Haselnussbomber/HaselCommon.git",
+      "Version": "a3e0063a999120c5db465c86e8fce5cf9b0c7442",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-01T23:52:38.8862546Z"
+    },
+    {
+      "Type": 1,
+      "Key": "Microsoft.Extensions.DependencyInjection.Abstractions",
+      "Version": "10.0.15",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-01T23:52:38.8862754Z"
+    },
+    {
+      "Type": 1,
+      "Key": "Microsoft.Extensions.Logging.Abstractions",
+      "Version": "10.0.15",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-01T23:52:38.8862755Z"
+    },
+    {
+      "Type": 1,
+      "Key": "Archipelago.MultiClient.Net.Analyzers",
+      "Version": "2.0.3",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-01T23:55:53.7565956Z"
     }
   ]
 }
