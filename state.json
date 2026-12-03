@@ -87623,9 +87623,9 @@
           }
         },
         "QoLBar": {
-          "BuiltCommit": "eb1da5f93f56cd2ff43316fdb96cc3712abec519",
-          "TimeBuilt": "2026-05-07T21:28:52.2105281+00:00",
-          "EffectiveVersion": "2.3.3.9",
+          "BuiltCommit": "a63a5a75f899259ceab3a6794f87cf1f410e3bf7",
+          "TimeBuilt": "2026-12-02T16:39:51.3327794+00:00",
+          "EffectiveVersion": "2.3.3.10",
           "MinimumVersion": null,
           "Changelogs": {
             "2.3.2.0": {
@@ -87775,6 +87775,22 @@
             "2.3.3.9": {
               "TimeReleased": "2026-05-07T21:28:52.2105293+00:00",
               "Changelog": "- Fixed CS change",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "UnknownX7"
+            },
+            "2.3.3.10": {
+              "TimeReleased": "2026-12-02T16:39:51.3328131+00:00",
+              "Changelog": "- Fixed for 7.58h (Thanks to OmegaJackie)",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
@@ -316935,9 +316951,9 @@
           "Changelogs": {}
         },
         "DailyDuty": {
-          "BuiltCommit": "0499f20eec19f5e549560f2491a519da49b926d7",
-          "TimeBuilt": "2026-12-01T03:07:05.4644521+00:00",
-          "EffectiveVersion": "6.1.0.6",
+          "BuiltCommit": "f64b87d4f67f403e449210818110a28f4d26a5e7",
+          "TimeBuilt": "2026-12-03T00:51:44.3109302+00:00",
+          "EffectiveVersion": "6.1.0.9",
           "MinimumVersion": null,
           "Changelogs": {
             "5.3.0.0": {
@@ -318026,6 +318042,46 @@
                 }
               ],
               "Reviewer": "nebel",
+              "Submitter": "MidoriKami"
+            },
+            "6.1.0.7": {
+              "TimeReleased": "2026-12-02T16:42:57.4695867+00:00",
+              "Changelog": "Fix loading race condition when enabling... basically anything.",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/MidoriKami/KamiToolKit",
+                  "Version": "bf35a328e44328eb4a34dba3de60d57b01eeac70"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "MidoriKami"
+            },
+            "6.1.0.9": {
+              "TimeReleased": "2026-12-03T00:51:44.3109734+00:00",
+              "Changelog": "Fix GC Teleports taking you to the wrong city (silly 0-indexing error)\n\nFix todo panels not setting default scale correctly.\n\nFix modules not resetting correctly.",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/MidoriKami/KamiToolKit",
+                  "Version": "76191f03b81d0ea5f613b2b8803428521496a146"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
               "Submitter": "MidoriKami"
             }
           }
@@ -344302,9 +344358,9 @@
           }
         },
         "ARealmRepopulated": {
-          "BuiltCommit": "78ba4902d118c1429f44c8b13175e100a38a1cd9",
-          "TimeBuilt": "2026-11-24T07:49:00.3378386+00:00",
-          "EffectiveVersion": "0.1.15.0",
+          "BuiltCommit": "9d1ae549911a3ad625b4218761c66b51506aec79",
+          "TimeBuilt": "2026-12-03T06:57:05.2295326+00:00",
+          "EffectiveVersion": "0.1.16.0",
           "MinimumVersion": null,
           "Changelogs": {
             "0.1.4.4": {
@@ -346054,6 +346110,166 @@
             "0.1.15.0": {
               "TimeReleased": "2026-11-24T07:49:00.3378402+00:00",
               "Changelog": "## Functional Changes\n- added the ability to reuse actors across scenarios",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "Microsoft.Extensions.DependencyInjection",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Logging",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.DependencyInjection.Abstractions",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Logging.Abstractions",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Options",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Extensions.Primitives",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "coverlet.collector",
+                  "Version": "8.0.1"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "2.0.2"
+                },
+                {
+                  "Key": "Microsoft.NET.Test.Sdk",
+                  "Version": "18.3.0"
+                },
+                {
+                  "Key": "Serilog",
+                  "Version": "4.3.0"
+                },
+                {
+                  "Key": "Shouldly",
+                  "Version": "4.3.0"
+                },
+                {
+                  "Key": "xunit.runner.visualstudio",
+                  "Version": "3.1.5"
+                },
+                {
+                  "Key": "xunit.v3",
+                  "Version": "3.2.2"
+                },
+                {
+                  "Key": "DiffEngine",
+                  "Version": "11.3.0"
+                },
+                {
+                  "Key": "EmptyFiles",
+                  "Version": "4.4.0"
+                },
+                {
+                  "Key": "Microsoft.ApplicationInsights",
+                  "Version": "2.23.0"
+                },
+                {
+                  "Key": "Microsoft.Bcl.AsyncInterfaces",
+                  "Version": "6.0.0"
+                },
+                {
+                  "Key": "Microsoft.CodeCoverage",
+                  "Version": "18.3.0"
+                },
+                {
+                  "Key": "Microsoft.Testing.Extensions.Telemetry",
+                  "Version": "1.9.1"
+                },
+                {
+                  "Key": "Microsoft.Testing.Extensions.TrxReport.Abstractions",
+                  "Version": "1.9.1"
+                },
+                {
+                  "Key": "Microsoft.Testing.Platform",
+                  "Version": "1.9.1"
+                },
+                {
+                  "Key": "Microsoft.Testing.Platform.MSBuild",
+                  "Version": "1.9.1"
+                },
+                {
+                  "Key": "Microsoft.TestPlatform.ObjectModel",
+                  "Version": "18.3.0"
+                },
+                {
+                  "Key": "Microsoft.TestPlatform.TestHost",
+                  "Version": "18.3.0"
+                },
+                {
+                  "Key": "Microsoft.Win32.Registry",
+                  "Version": "5.0.0"
+                },
+                {
+                  "Key": "Newtonsoft.Json",
+                  "Version": "13.0.3"
+                },
+                {
+                  "Key": "System.CodeDom",
+                  "Version": "6.0.0"
+                },
+                {
+                  "Key": "System.Management",
+                  "Version": "6.0.1"
+                },
+                {
+                  "Key": "xunit.analyzers",
+                  "Version": "1.27.0"
+                },
+                {
+                  "Key": "xunit.v3.assert",
+                  "Version": "3.2.2"
+                },
+                {
+                  "Key": "xunit.v3.common",
+                  "Version": "3.2.2"
+                },
+                {
+                  "Key": "xunit.v3.core.mtp-v1",
+                  "Version": "3.2.2"
+                },
+                {
+                  "Key": "xunit.v3.extensibility.core",
+                  "Version": "3.2.2"
+                },
+                {
+                  "Key": "xunit.v3.mtp-v1",
+                  "Version": "3.2.2"
+                },
+                {
+                  "Key": "xunit.v3.runner.common",
+                  "Version": "3.2.2"
+                },
+                {
+                  "Key": "xunit.v3.runner.inproc.console",
+                  "Version": "3.2.2"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "NetStyx"
+            },
+            "0.1.16.0": {
+              "TimeReleased": "2026-12-03T06:57:05.2295553+00:00",
+              "Changelog": "## Functional Changes\n- Scenario import and export functionality moved from the scenario editor to the scenario list.\n- Recompilation to use the new definition of PlayActionTimeline ",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
@@ -377730,6 +377946,20 @@
       "Version": "2.0.3",
       "ReviewedBy": "nathanctech",
       "ReviewedAt": "2026-12-01T23:55:53.7565956Z"
+    },
+    {
+      "Type": 2,
+      "Key": "https://github.com/MidoriKami/KamiToolKit",
+      "Version": "bf35a328e44328eb4a34dba3de60d57b01eeac70",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-02T16:42:57.5724555Z"
+    },
+    {
+      "Type": 2,
+      "Key": "https://github.com/MidoriKami/KamiToolKit",
+      "Version": "76191f03b81d0ea5f613b2b8803428521496a146",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-03T00:51:44.4166162Z"
     }
   ]
 }
