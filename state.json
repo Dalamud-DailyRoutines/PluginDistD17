@@ -3782,9 +3782,9 @@
           }
         },
         "Malmstone": {
-          "BuiltCommit": "dbffb5c6f99683e459e9a36432a6221c5c4f71f1",
-          "TimeBuilt": "2026-04-30T05:07:47.6313884+00:00",
-          "EffectiveVersion": "1.0.8.3",
+          "BuiltCommit": "aed8d800f15f0b2323dcf58a4aef379ec341e18b",
+          "TimeBuilt": "2026-12-04T16:57:37.919216+00:00",
+          "EffectiveVersion": "1.0.9.0",
           "MinimumVersion": null,
           "Changelogs": {
             "1.0.7.1": {
@@ -3901,6 +3901,22 @@
             "1.0.8.3": {
               "TimeReleased": "2026-04-30T05:07:47.6314257+00:00",
               "Changelog": "- Update for 7.5 API 15\n",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nebel",
+              "Submitter": "pinapelz"
+            },
+            "1.0.9.0": {
+              "TimeReleased": "2026-12-04T16:57:37.9192386+00:00",
+              "Changelog": "- Re-work UI layout, more spacing/organization\n- Add playtime estimates for each mode\n- Improve wording of UI labels\n",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
@@ -123854,9 +123870,9 @@
           }
         },
         "Dalamud.CharacterSync": {
-          "BuiltCommit": "2a9f15e52b833d7b4c36be111bd9aff3d3411403",
-          "TimeBuilt": "2026-04-30T23:40:25.9350479+00:00",
-          "EffectiveVersion": "2.1.1.1",
+          "BuiltCommit": "dd6f66af2527e175210cb5fbfb8ae0e86704576d",
+          "TimeBuilt": "2026-12-04T16:41:43.3431498+00:00",
+          "EffectiveVersion": "2.1.2.2",
           "MinimumVersion": null,
           "Changelogs": {
             "2.0.0.11": {
@@ -124054,6 +124070,30 @@
             "2.1.1.1": {
               "TimeReleased": "2026-04-30T23:40:25.9350939+00:00",
               "Changelog": "You can now configure how many backups are saved. There\u0027s also a button in the /pcharsync menu to open up the backups folder for easier access.\nPatch 7.5/API15 support.\n",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "StyleCop.Analyzers",
+                  "Version": "1.2.0-beta.333"
+                },
+                {
+                  "Key": "StyleCop.Analyzers.Unstable",
+                  "Version": "1.2.0.333"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "Xpahtalo"
+            },
+            "2.1.2.2": {
+              "TimeReleased": "2026-12-04T16:41:43.3432296+00:00",
+              "Changelog": "Fixed file hook after last FFXIV update broke it.\n",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
