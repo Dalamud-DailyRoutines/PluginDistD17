@@ -339966,9 +339966,9 @@
           }
         },
         "Dalamud.CharacterSync": {
-          "BuiltCommit": "196cd2b912f07995ba223200f63a4203a3856c0a",
-          "TimeBuilt": "2026-02-23T23:35:57.9407235+00:00",
-          "EffectiveVersion": "2.1.1.0",
+          "BuiltCommit": "9c284d5861d6859077baae2671a0db05470ee391",
+          "TimeBuilt": "2026-12-03T14:39:37.1979909+00:00",
+          "EffectiveVersion": "2.1.2.1",
           "MinimumVersion": null,
           "Changelogs": {
             "2.1.0.0": {
@@ -340017,6 +340017,54 @@
                 }
               ],
               "Reviewer": "reiichi001",
+              "Submitter": "Xpahtalo"
+            },
+            "2.1.2.0": {
+              "TimeReleased": "2026-12-03T14:09:29.7769034+00:00",
+              "Changelog": "Fixed file hook after last FFXIV update broke it.\n",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "StyleCop.Analyzers",
+                  "Version": "1.2.0-beta.333"
+                },
+                {
+                  "Key": "StyleCop.Analyzers.Unstable",
+                  "Version": "1.2.0.333"
+                }
+              ],
+              "Reviewer": "nebel",
+              "Submitter": "Xpahtalo"
+            },
+            "2.1.2.1": {
+              "TimeReleased": "2026-12-03T14:39:37.198017+00:00",
+              "Changelog": "Fixed file hook after last FFXIV update broke it.\n",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "StyleCop.Analyzers",
+                  "Version": "1.2.0-beta.333"
+                },
+                {
+                  "Key": "StyleCop.Analyzers.Unstable",
+                  "Version": "1.2.0.333"
+                }
+              ],
+              "Reviewer": "nathanctech",
               "Submitter": "Xpahtalo"
             }
           }
