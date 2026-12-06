@@ -7236,7 +7236,7 @@
     "Author": "NotNite, MidoriKami, maintained by Khayle",
     "Name": "OfDungeonsDeep",
     "InternalName": "OfDungeonsDeep",
-    "AssemblyVersion": "1.1.15.0",
+    "AssemblyVersion": "1.1.15.1",
     "Description": "Based loosely on DeepDungeonDex (by Strati), OfDungeonsDeep is an all-in-one tool for Deep Dungeon floor and mob information.\nData sourced with permission from https://www.ddcompendium.com/.",
     "ApplicableVersion": "any",
     "Tags": [
@@ -7255,11 +7255,12 @@
     "AcceptsFeedback": true,
     "_isDip17Plugin": true,
     "_Dip17Channel": "stable",
+    "RepoUrl": "https://github.com/NotNite/OfDungeonsDeep.git",
     "IsHide": "False",
     "TestingAssemblyVersion": "1.0.0.0",
     "TestingDalamudApiLevel": 15,
     "IsTestingExclusive": "False",
-    "LastUpdate": "1777765587",
+    "LastUpdate": "1796532300",
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Dalamud-DailyRoutines/PluginDistD17/main/stable/OfDungeonsDeep/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/Dalamud-DailyRoutines/PluginDistD17/main/testing-live/OfDungeonsDeep/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Dalamud-DailyRoutines/PluginDistD17/main/testing-live/OfDungeonsDeep/latest.zip"
