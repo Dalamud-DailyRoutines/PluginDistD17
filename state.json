@@ -13252,9 +13252,9 @@
           }
         },
         "NoTankYou": {
-          "BuiltCommit": "52a052c1d1bf758d5c64eec13df7a5a5281eae85",
-          "TimeBuilt": "2026-08-22T17:18:25.2435662+00:00",
-          "EffectiveVersion": "7.4.4.7",
+          "BuiltCommit": "fd6b403cf68edb6f5319a69171fb794b76335c7e",
+          "TimeBuilt": "2026-12-23T14:24:50.2240458+00:00",
+          "EffectiveVersion": "7.4.5.5",
           "MinimumVersion": null,
           "Changelogs": {
             "7.1.0.2": {
@@ -14648,6 +14648,30 @@
                 {
                   "Key": "https://github.com/MidoriKami/KamiToolKit",
                   "Version": "0e1695ca74013cef639f6b941fc436e673c21f47"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "SixLabors.ImageSharp",
+                  "Version": "3.1.12"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "MidoriKami"
+            },
+            "7.4.5.5": {
+              "TimeReleased": "2026-12-23T14:24:50.2240474+00:00",
+              "Changelog": "Reworked UI, updated UI toolkit. The game should no longer freeze for a quarter second when opening the config window (wooo upgrades!).\n\nBanner Overlay was tweaked slightly.\n\nNo functional changes.",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/MidoriKami/KamiToolKit",
+                  "Version": "04544b14a23043f3ef47802018df937a790721ea"
                 },
                 {
                   "Key": "DalamudPackager",
@@ -109466,9 +109490,9 @@
           }
         },
         "DailyDuty": {
-          "BuiltCommit": "e0a2d152830b538e7b4f53056e9fa3549495da43",
-          "TimeBuilt": "2026-12-20T01:48:14.7416366+00:00",
-          "EffectiveVersion": "6.1.2.2",
+          "BuiltCommit": "71f11678649d0adb1201a7b7294a61dc6a5810cb",
+          "TimeBuilt": "2026-12-23T14:15:00.8083197+00:00",
+          "EffectiveVersion": "6.1.2.5",
           "MinimumVersion": null,
           "Changelogs": {
             "5.2.0.0": {
@@ -111477,6 +111501,26 @@
                 }
               ],
               "Reviewer": "nebel",
+              "Submitter": "MidoriKami"
+            },
+            "6.1.2.5": {
+              "TimeReleased": "2026-12-23T14:15:00.8083857+00:00",
+              "Changelog": "Fix Todo Panel when people use the \u0022wrong\u0022 _ToDoList orientation.",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/MidoriKami/KamiToolKit",
+                  "Version": "04544b14a23043f3ef47802018df937a790721ea"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
               "Submitter": "MidoriKami"
             }
           }
@@ -258844,9 +258888,9 @@
           }
         },
         "VanillaPlus": {
-          "BuiltCommit": "88bffca8ff1fffb9c25ece1f6f873be706e82c22",
-          "TimeBuilt": "2026-12-22T01:38:23.515944+00:00",
-          "EffectiveVersion": "1.4.7.3",
+          "BuiltCommit": "820c2bcaf617d3beb5031ea9ab7fa610080f8235",
+          "TimeBuilt": "2026-12-23T14:24:38.6748416+00:00",
+          "EffectiveVersion": "1.4.7.4",
           "MinimumVersion": null,
           "Changelogs": {
             "0.1.1.6": {
@@ -265964,6 +266008,42 @@
               ],
               "Reviewer": "nathanctech",
               "Submitter": "MidoriKami"
+            },
+            "1.4.7.4": {
+              "TimeReleased": "2026-12-23T14:24:38.6748659+00:00",
+              "Changelog": "Fix Overlay Addons hiding by mistake.",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/MidoriKami/KamiToolKit",
+                  "Version": "04544b14a23043f3ef47802018df937a790721ea"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "LuminaSupplemental.Excel",
+                  "Version": "7.0.1"
+                },
+                {
+                  "Key": "CSVFile",
+                  "Version": "3.2.1"
+                },
+                {
+                  "Key": "CsvHelper",
+                  "Version": "30.0.1"
+                },
+                {
+                  "Key": "Sylvan.Data.Csv",
+                  "Version": "1.4.3"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "MidoriKami"
             }
           }
         },
@@ -268136,9 +268216,9 @@
           }
         },
         "Altoholic": {
-          "BuiltCommit": "66dc939e6a60e3cf97ef2f1c530a7c6ae001459f",
-          "TimeBuilt": "2026-12-10T18:29:57.8878896+00:00",
-          "EffectiveVersion": "1.17.2.0",
+          "BuiltCommit": "5579e60bb56322b8b5094f8084dab2e06274a7a3",
+          "TimeBuilt": "2026-12-23T14:44:14.6218112+00:00",
+          "EffectiveVersion": "1.17.3.0",
           "MinimumVersion": null,
           "Changelogs": {
             "1.0.0.0": {
@@ -271228,6 +271308,50 @@
             "1.17.2.0": {
               "TimeReleased": "2026-12-10T18:29:57.8878916+00:00",
               "Changelog": "- **Progress**: Add Starlight Celebration 2026 event and rewards\n",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "Dapper",
+                  "Version": "2.1.100"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "2.0.5"
+                },
+                {
+                  "Key": "Microsoft.Data.Sqlite.Core",
+                  "Version": "11.0.1"
+                },
+                {
+                  "Key": "SQLitePCLRaw.bundle_e_sqlite3",
+                  "Version": "3.0.5"
+                },
+                {
+                  "Key": "SQLite",
+                  "Version": "3.53.4"
+                },
+                {
+                  "Key": "SQLitePCLRaw.config.e_sqlite3",
+                  "Version": "3.0.5"
+                },
+                {
+                  "Key": "SQLitePCLRaw.core",
+                  "Version": "3.0.5"
+                },
+                {
+                  "Key": "SQLitePCLRaw.provider.e_sqlite3",
+                  "Version": "3.0.5"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "Sohtoren"
+            },
+            "1.17.3.0": {
+              "TimeReleased": "2026-12-23T14:44:14.6218507+00:00",
+              "Changelog": "- **Progress**: Add missing Starlight sled reward\u0022\n",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
@@ -278652,9 +278776,9 @@
           }
         },
         "LapCatCounter": {
-          "BuiltCommit": "1e2e8f4322600ef987f50778d93dd930756c8179",
-          "TimeBuilt": "2026-12-08T15:38:25.1208966+00:00",
-          "EffectiveVersion": "1.1.2.0",
+          "BuiltCommit": "6b9ecc453c089ce1753e5562a4d91f41c0311a0e",
+          "TimeBuilt": "2026-12-23T16:09:47.8664834+00:00",
+          "EffectiveVersion": "1.1.3.0",
           "MinimumVersion": null,
           "Changelogs": {
             "1.1.0.0": {
@@ -278708,6 +278832,22 @@
             "1.1.2.0": {
               "TimeReleased": "2026-12-08T15:38:25.1208985+00:00",
               "Changelog": "v1.1.2.0 Added 10 more achievements. Added a link in main window for support discord.  Updated headers for the stat window to allow sorting by stat type.",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "PinkKittyCatte"
+            },
+            "1.1.3.0": {
+              "TimeReleased": "2026-12-23T16:09:47.8665302+00:00",
+              "Changelog": "v1.1.3.0 Added opt-in leaderboard ranked by most time in laps. Various UI tweaks and cleanup.",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
@@ -383394,6 +383534,13 @@
       "Version": "57d93a0cb90456517bd11a44b16ab967eba25f15",
       "ReviewedBy": "nathanctech",
       "ReviewedAt": "2026-12-22T01:38:23.5773311Z"
+    },
+    {
+      "Type": 2,
+      "Key": "https://github.com/MidoriKami/KamiToolKit",
+      "Version": "04544b14a23043f3ef47802018df937a790721ea",
+      "ReviewedBy": "nathanctech",
+      "ReviewedAt": "2026-12-23T14:15:00.9003218Z"
     }
   ]
 }
