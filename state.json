@@ -278776,9 +278776,9 @@
           }
         },
         "LapCatCounter": {
-          "BuiltCommit": "6b9ecc453c089ce1753e5562a4d91f41c0311a0e",
-          "TimeBuilt": "2026-12-23T16:09:47.8664834+00:00",
-          "EffectiveVersion": "1.1.3.0",
+          "BuiltCommit": "5affaff0cac96e48b1a97adbdab56f61053ad2e5",
+          "TimeBuilt": "2026-12-23T21:38:15.5049741+00:00",
+          "EffectiveVersion": "1.1.3.1",
           "MinimumVersion": null,
           "Changelogs": {
             "1.1.0.0": {
@@ -278848,6 +278848,22 @@
             "1.1.3.0": {
               "TimeReleased": "2026-12-23T16:09:47.8665302+00:00",
               "Changelog": "v1.1.3.0 Added opt-in leaderboard ranked by most time in laps. Various UI tweaks and cleanup.",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "PinkKittyCatte"
+            },
+            "1.1.3.1": {
+              "TimeReleased": "2026-12-23T21:38:15.5049999+00:00",
+              "Changelog": "v1.1.3.1 Added opt-in leaderboard ranked by most time in laps. Various UI tweaks and cleanup. Edit: Fixed menu close/collapse buttons being weird.",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
@@ -282336,6 +282352,70 @@
               ],
               "Reviewer": "nathanctech",
               "Submitter": "GitHixy"
+            }
+          }
+        },
+        "NiceTitle": {
+          "BuiltCommit": "dc9d26dc182444989c47d676a9d834a5e2759901",
+          "TimeBuilt": "2026-12-23T21:46:35.4210291+00:00",
+          "EffectiveVersion": "1.0.0.0",
+          "MinimumVersion": null,
+          "Changelogs": {
+            "1.0.0.0": {
+              "TimeReleased": "2026-12-23T21:46:35.4210703+00:00",
+              "Changelog": "Version 1.0.0.0:\n  - Titles on player nameplates colored by rarity: Rare, Epic, Legendary, Ultimate\n  - Animated rainbow for Ultimate titles\n  - Rarity from a baked FFXIV Collect snapshot, no network requests\n  - Per-rarity toggles with ownership share in settings\n  - Reduced nameplate flashing while titles animate\n",
+              "UsedNeeds": [
+                {
+                  "Key": "https://github.com/megurte/DalamudInjector.git",
+                  "Version": "73018b9f59583b4a8a9045e6d16bc98fecccd2f3"
+                },
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "Microsoft.Extensions.DependencyInjection",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.Build",
+                  "Version": "18.0.2"
+                },
+                {
+                  "Key": "Microsoft.Build.Framework",
+                  "Version": "18.0.2"
+                },
+                {
+                  "Key": "Microsoft.Extensions.DependencyInjection.Abstractions",
+                  "Version": "10.0.1"
+                },
+                {
+                  "Key": "Microsoft.NET.StringTools",
+                  "Version": "18.0.2"
+                },
+                {
+                  "Key": "System.Configuration.ConfigurationManager",
+                  "Version": "9.0.0"
+                },
+                {
+                  "Key": "System.Diagnostics.EventLog",
+                  "Version": "9.0.0"
+                },
+                {
+                  "Key": "System.Reflection.MetadataLoadContext",
+                  "Version": "9.0.0"
+                },
+                {
+                  "Key": "System.Security.Cryptography.ProtectedData",
+                  "Version": "9.0.6"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "megurte"
             }
           }
         }
@@ -354983,9 +355063,9 @@
           }
         },
         "HitSpark": {
-          "BuiltCommit": "adc928d58b1fb72c76d087309fefaeb0e9a35755",
-          "TimeBuilt": "2026-12-16T20:16:53.1817498+00:00",
-          "EffectiveVersion": "0.9.0.0",
+          "BuiltCommit": "c0173da53086fb1fd9f4537d1c15ab436ca3747c",
+          "TimeBuilt": "2026-12-23T22:22:25.7567493+00:00",
+          "EffectiveVersion": "0.10.0.0",
           "MinimumVersion": null,
           "Changelogs": {
             "0.1.0.0": {
@@ -355175,6 +355255,30 @@
             "0.9.0.0": {
               "TimeReleased": "2026-12-16T20:16:53.1817513+00:00",
               "Changelog": "- Added: \u0022Fixed spot on screen\u0022 anchor (Motion tab). A category can appear at the same place on your screen, like the game\u0027s own buff and debuff text, instead of following a character. Set the spot with Screen X and Y; a marker shows it while you edit.\n- Added: Test in world can play only the kinds you pick. The filter button next to it has quick picks (crits and direct hits, damage over time, healing...) or a tick for every category.\n- Added: works with Gaolbreak. While it\u0027s loaded, numbers are drawn in an invisible window it can layer with the game\u0027s UI instead of ending up hidden under it. General, Draw layer to choose by hand.\n- Changed: sounds of actions split by Multi-hit now play when their numbers appear, so they stay in time with delayed hits. Choose the first hit, the last hit or every hit (Sounds, Multi-hit actions), with a separate choice for positionals.\n- Added: \u0022Positionals on top\u0022 (Sounds). A positional\u0027s sound can play together with the hit\u0027s own sound instead of replacing it.\n",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                },
+                {
+                  "Key": "NAudio.Wasapi",
+                  "Version": "2.2.1"
+                },
+                {
+                  "Key": "NAudio.Core",
+                  "Version": "2.2.1"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "GitHixy"
+            },
+            "0.10.0.0": {
+              "TimeReleased": "2026-12-23T22:22:25.7567697+00:00",
+              "Changelog": "- Added: damage and healing over time can add up into one number that stays on the target and plays out when the ticks stop. In the preset editor, turn on Merge hits for that category, then \u0022Until the effect ends\u0022.\n- Added: a number coloured by a positional now also takes the outline colour and width of the positional\u0027s style. General, Positional outline turns it off.\n- Added: letter spacing for captions, separate from the number\u0027s.\n- Added: a caption left or right of the number can line up with its top, centre or bottom.\n- Improved: captions beside the number are centred on the digits themselves; with some fonts they sat too high.\n- Fixed: captions and text in the Interface font no longer blur at large sizes.\n- Fixed: blurry titles and values in HitSpark\u0027s own windows, like the cards in Diagnostics.\n",
               "UsedNeeds": [
                 {
                   "Key": "DalamudPackager",
@@ -355483,6 +355587,30 @@
               ],
               "Reviewer": "nathanctech",
               "Submitter": "SheepGoMeh"
+            }
+          }
+        },
+        "TalkTypewriter": {
+          "BuiltCommit": "e2700e3cffdc6d0040746760de79c3c70971efed",
+          "TimeBuilt": "2026-12-23T21:22:23.3428151+00:00",
+          "EffectiveVersion": "0.1.0.0",
+          "MinimumVersion": null,
+          "Changelogs": {
+            "0.1.0.0": {
+              "TimeReleased": "2026-12-23T21:22:23.3428549+00:00",
+              "Changelog": "This is a plugin that displays **Talk** addon text at a configurable cps (characters per second) instead of the vanilla behavior. Displaying all text at once can make reading difficult and this was a solution to an accessibility problem that client doesn\u0027t offer natively.\r\n\r\nThe timing hook lives in **PreDraw** and writes through **AtkTextNode.SetText**. The unsafe usage exists in order to pass a null-terminated buffer to that native call. **Importantly**, it never advances dialogue and registers no input hooks of its own. It only reads the **Talk** node\u0027s text and input state and writes nothing outside of that revealed text. It has been tested on a variety of NPC dialogue and in cutscenes that use the standard Talk addon, and the /ttw commands have been confirmed working.\r\n\r\n**DeepSeek V4.1 Flash Fast** (Copilot level) wrote most the code under my creative direction, but I wanted to make sure that standards were properly followed. As such, in-game testing and probing was done manually by myself.",
+              "UsedNeeds": [
+                {
+                  "Key": "DalamudPackager",
+                  "Version": "15.0.0"
+                },
+                {
+                  "Key": "DotNet.ReproducibleBuilds",
+                  "Version": "1.2.39"
+                }
+              ],
+              "Reviewer": "nathanctech",
+              "Submitter": "ViewtifulSlayer"
             }
           }
         }
